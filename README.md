@@ -9,7 +9,7 @@
 
 I own **Gujarat Forms** and run it with my team. I have 3+ years in Node.js, now at Hopestone and before that at AIS Technolabs, where I built backends for real-time games.
 
-**[Portfolio](https://portfolio-yash-9898.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/suthar-yash-46a16620a)** · **[Email](mailto:yash.suthar9898@gmail.com)**
+**[Portfolio](https://portfolio-yash-9898.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/suthar-yash-46a16620a)** · **[Instagram](https://www.instagram.com/imyashsuthar)** · **[Email](mailto:yash.suthar9898@gmail.com)**
 
 ## Selected work
 
@@ -23,6 +23,23 @@ I own **Gujarat Forms** and run it with my team. I have 3+ years in Node.js, now
 </a>
 
 Most of this code is private. [See the live projects on my portfolio](https://portfolio-yash-9898.vercel.app/work).
+
+## Websites I have built
+
+| | |
+|:--|:--|
+| **[Silograze](https://silograze.com/)** | Company website for a machinery and steel building manufacturer that exports |
+| **[KuberDham](https://kuberdham.com/)** | Gujarati website for a Hanumanji temple in Himmatnagar |
+| **Panchal Samaj** | Community site with a village-wise family directory and an admin panel |
+| **Hariom Family Dental Clinic** | Clinic website with treatments, gallery and appointment booking |
+
+## Experience
+
+| | | |
+|:--|:--|:--|
+| **Hopestone** | Senior Node.js Developer | Jan 2025 to now |
+| **AIS Technolabs** | Back End Developer | Aug 2023 to Jan 2025 |
+| **Excellent IT** | Internship Trainee | May 2023 to Aug 2023 |
 
 ## What I work with
 
